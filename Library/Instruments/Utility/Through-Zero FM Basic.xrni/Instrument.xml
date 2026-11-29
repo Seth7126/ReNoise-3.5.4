@@ -1,0 +1,1911 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RenoiseInstrument doc_version="33">
+  <SelectedPresetLibrary>User Library</SelectedPresetLibrary>
+  <Name>Through-Zero FM Basic</Name>
+  <CopyIntoNewSampleNameCounter>0</CopyIntoNewSampleNameCounter>
+  <CopyIntoNewInstrumentNameCounter>0</CopyIntoNewInstrumentNameCounter>
+  <GlobalProperties>
+    <Macro0>
+      <Value>50</Value>
+      <Visualization>Device only</Visualization>
+      <Name>Carrier WT pos</Name>
+      <Mappings>
+        <Mapping>
+          <DestChainType>SampleDSP</DestChainType>
+          <DestChainIndex>0</DestChainIndex>
+          <DestDeviceIndex>1</DestDeviceIndex>
+          <DestParameterIndex>1</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+        <Mapping>
+          <DestChainType>SampleDSP</DestChainType>
+          <DestChainIndex>1</DestChainIndex>
+          <DestDeviceIndex>1</DestDeviceIndex>
+          <DestParameterIndex>1</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+        <Mapping>
+          <DestChainType>SampleDSP</DestChainType>
+          <DestChainIndex>2</DestChainIndex>
+          <DestDeviceIndex>1</DestDeviceIndex>
+          <DestParameterIndex>1</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+        <Mapping>
+          <DestChainType>SampleDSP</DestChainType>
+          <DestChainIndex>3</DestChainIndex>
+          <DestDeviceIndex>1</DestDeviceIndex>
+          <DestParameterIndex>1</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+      </Mappings>
+    </Macro0>
+    <Macro1>
+      <Value>46.6666679</Value>
+      <Visualization>Device only</Visualization>
+      <Name>***TZFM***</Name>
+      <Mappings>
+        <Mapping>
+          <DestChainType>ModulationSet</DestChainType>
+          <DestChainIndex>0</DestChainIndex>
+          <DestDeviceIndex>0</DestDeviceIndex>
+          <DestParameterIndex>3</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+      </Mappings>
+    </Macro1>
+    <Macro2>
+      <Value>50</Value>
+      <Visualization>Device only</Visualization>
+      <Name>TZFM amp</Name>
+      <Mappings>
+        <Mapping>
+          <DestChainType>SampleDSP</DestChainType>
+          <DestChainIndex>5</DestChainIndex>
+          <DestDeviceIndex>1</DestDeviceIndex>
+          <DestParameterIndex>1</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Exp Fast</Scaling>
+        </Mapping>
+      </Mappings>
+    </Macro2>
+    <Macro3>
+      <Value>50</Value>
+      <Visualization>Device only</Visualization>
+      <Name>Freq offset</Name>
+      <Mappings>
+        <Mapping>
+          <DestChainType>SampleDSP</DestChainType>
+          <DestChainIndex>5</DestChainIndex>
+          <DestDeviceIndex>1</DestDeviceIndex>
+          <DestParameterIndex>2</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+      </Mappings>
+    </Macro3>
+    <Macro4>
+      <Value>50</Value>
+      <Visualization>Device only</Visualization>
+      <Name>TZFM rate</Name>
+      <Mappings>
+        <Mapping>
+          <DestChainType>SampleDSP</DestChainType>
+          <DestChainIndex>5</DestChainIndex>
+          <DestDeviceIndex>1</DestDeviceIndex>
+          <DestParameterIndex>3</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+      </Mappings>
+    </Macro4>
+    <Macro5>
+      <Value>50</Value>
+      <Visualization>Device only</Visualization>
+      <Name>Modu shape</Name>
+      <Mappings>
+        <Mapping>
+          <DestChainType>SampleDSP</DestChainType>
+          <DestChainIndex>5</DestChainIndex>
+          <DestDeviceIndex>1</DestDeviceIndex>
+          <DestParameterIndex>4</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+      </Mappings>
+    </Macro5>
+    <Macro6>
+      <Value>50</Value>
+      <Visualization>Device only</Visualization>
+      <Name>FLT Freq</Name>
+      <Mappings>
+        <Mapping>
+          <DestChainType>ModulationSet</DestChainType>
+          <DestChainIndex>0</DestChainIndex>
+          <DestDeviceIndex>0</DestDeviceIndex>
+          <DestParameterIndex>4</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+      </Mappings>
+    </Macro6>
+    <Macro7>
+      <Value>50</Value>
+      <Visualization>Device only</Visualization>
+      <Name>FLT Reso</Name>
+      <Mappings>
+        <Mapping>
+          <DestChainType>ModulationSet</DestChainType>
+          <DestChainIndex>0</DestChainIndex>
+          <DestDeviceIndex>0</DestDeviceIndex>
+          <DestParameterIndex>5</DestParameterIndex>
+          <Min>0.0</Min>
+          <Max>1.0</Max>
+          <Scaling>Linear</Scaling>
+        </Mapping>
+      </Mappings>
+    </Macro7>
+    <PitchbendMacro>
+      <Value>50</Value>
+      <Visualization>Device only</Visualization>
+    </PitchbendMacro>
+    <ModulationWheelMacro>
+      <Value>0.0</Value>
+      <Visualization>Device only</Visualization>
+    </ModulationWheelMacro>
+    <ChannelPressureMacro>
+      <Value>0.0</Value>
+      <Visualization>Device only</Visualization>
+    </ChannelPressureMacro>
+    <MacrosVisible>true</MacrosVisible>
+    <Volume>1.0</Volume>
+    <Transpose>0</Transpose>
+    <Scale>Pentatonic Minor</Scale>
+    <ScaleKey>C</ScaleKey>
+    <Quantize>None</Quantize>
+    <Monophonic>false</Monophonic>
+    <MonophonicGlide>0</MonophonicGlide>
+    <Comments>
+      <Comment>Through-Zero FM using Macro pitch control [Macro 2]</Comment>
+      <Comment>The effect is highly dependent on BPM and LPB! turn these values up for more compelling FM type effects. If you're working at 4 LPB or other low LPB values, it won't sound like FM!</Comment>
+      <Comment/>
+      <Comment>•Macro 1 controls the carrier wave cross-fading wavetable position between sine, triangle, square, and saw waves. Feel free to substitute any other waveforms you like.</Comment>
+      <Comment/>
+      <Comment>•Macro 2 is automated via macro control in the fx section. Don't worry about it :) Gives visual feed back of the pitch modulation</Comment>
+      <Comment/>
+      <Comment>•Macro 3 controls the amplitude of the Through-Zero FM effect (pitch modulation)</Comment>
+      <Comment/>
+      <Comment>•Macro 4 offsets the frequency center of the modulation</Comment>
+      <Comment/>
+      <Comment>•Macro 5 controls the rate (up to 1 LPC) ***If you are working at low LPB values, it may not be fast enough to generate compelling FM***</Comment>
+      <Comment/>
+      <Comment>•Macro 6 controls the modulator shape via "FM shape" device in the fx section. sin, saw, pulse, random, and custom</Comment>
+      <Comment/>
+      <Comment>•Macro 7 controls BP Clean Frequency by default. Feel free to change the filter as desired!</Comment>
+      <Comment/>
+      <Comment>•Macro 8 is Filter resonance</Comment>
+      <Comment/>
+      <Comment>If you wish to add FX in the FX section, you can use the "SUM" lane to effect all carrier waves simultaneously, or add individual fx via their designated fx chains</Comment>
+      <Comment/>
+      <Comment>enjoy!</Comment>
+      <Comment>•Mr•Z∑NSPH∑R∑•••</Comment>
+    </Comments>
+    <ShowCommentsAfterLoading>false</ShowCommentsAfterLoading>
+    <BeatsPerMin>133</BeatsPerMin>
+  </GlobalProperties>
+  <MidiInputProperties>
+    <Channel>-1</Channel>
+    <NoteRangeStart>0</NoteRangeStart>
+    <NoteRangeEnd>119</NoteRangeEnd>
+    <AssignedTrack>-1</AssignedTrack>
+  </MidiInputProperties>
+  <PhraseGenerator>
+    <PlaybackSync>false</PlaybackSync>
+    <PlaybackMode>Off</PlaybackMode>
+    <SelectedPhraseIndex>-1</SelectedPhraseIndex>
+    <PhraseMap>
+      <SelectedMappingIndex>-1</SelectedMappingIndex>
+    </PhraseMap>
+  </PhraseGenerator>
+  <SampleGenerator>
+    <Samples>
+      <Sample>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>User Library</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Name>SINE</Name>
+        <FileName>//Temp:/var/folders/n6/91ctyclx4q7bh9rby0gl2pfw0000gn/T/Renoise-0-69169/Renoise_TmpPath-0-5/TempSampleRef269.flac</FileName>
+        <FileModificationDate>2025-02-03</FileModificationDate>
+        <FileModificationDayTime>09:54:26</FileModificationDayTime>
+        <Volume>1.0</Volume>
+        <Panning>0.5</Panning>
+        <Transpose>0</Transpose>
+        <Finetune>0</Finetune>
+        <BeatSyncIsActive>false</BeatSyncIsActive>
+        <BeatSyncMode>Repitch</BeatSyncMode>
+        <BeatSyncLines>16</BeatSyncLines>
+        <OneShotTrigger>false</OneShotTrigger>
+        <NewNoteAction>NoteOff</NewNoteAction>
+        <Oversample>false</Oversample>
+        <InterpolationMode>Cubic</InterpolationMode>
+        <AutoSeek>false</AutoSeek>
+        <AutoFade>false</AutoFade>
+        <LoopMode>Forward</LoopMode>
+        <LoopRelease>false</LoopRelease>
+        <LoopStart>0</LoopStart>
+        <LoopEnd>689</LoopEnd>
+        <SingleSliceTriggerEnabled>true</SingleSliceTriggerEnabled>
+        <IsAlias>false</IsAlias>
+        <MuteGroupIndex>-1</MuteGroupIndex>
+        <ModulationSetIndex>0</ModulationSetIndex>
+        <DeviceChainIndex>0</DeviceChainIndex>
+        <Mapping>
+          <Layer>Note-On Layer</Layer>
+          <BaseNote>48</BaseNote>
+          <NoteStart>0</NoteStart>
+          <NoteEnd>119</NoteEnd>
+          <MapKeyToPitch>true</MapKeyToPitch>
+          <VelocityStart>0</VelocityStart>
+          <VelocityEnd>127</VelocityEnd>
+          <MapVelocityToVolume>true</MapVelocityToVolume>
+        </Mapping>
+        <DisplayStart>0</DisplayStart>
+        <DisplayLength>689</DisplayLength>
+        <SelectionRangeStart>-1</SelectionRangeStart>
+        <SelectionRangeEnd>-1</SelectionRangeEnd>
+        <SelectedChannel>L+R</SelectedChannel>
+        <VZoomFactor>1.0</VZoomFactor>
+      </Sample>
+      <Sample>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>User Library</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Name>TRI</Name>
+        <FileName>//Temp:/var/folders/n6/91ctyclx4q7bh9rby0gl2pfw0000gn/T/Renoise-0-69169/Renoise_TmpPath-0-5/TempSampleRef270.flac</FileName>
+        <FileModificationDate>2025-02-03</FileModificationDate>
+        <FileModificationDayTime>09:54:26</FileModificationDayTime>
+        <Volume>1.0</Volume>
+        <Panning>0.5</Panning>
+        <Transpose>0</Transpose>
+        <Finetune>0</Finetune>
+        <BeatSyncIsActive>false</BeatSyncIsActive>
+        <BeatSyncMode>Repitch</BeatSyncMode>
+        <BeatSyncLines>16</BeatSyncLines>
+        <OneShotTrigger>false</OneShotTrigger>
+        <NewNoteAction>NoteOff</NewNoteAction>
+        <Oversample>false</Oversample>
+        <InterpolationMode>Cubic</InterpolationMode>
+        <AutoSeek>false</AutoSeek>
+        <AutoFade>false</AutoFade>
+        <LoopMode>Forward</LoopMode>
+        <LoopRelease>false</LoopRelease>
+        <LoopStart>0</LoopStart>
+        <LoopEnd>689</LoopEnd>
+        <SingleSliceTriggerEnabled>true</SingleSliceTriggerEnabled>
+        <IsAlias>false</IsAlias>
+        <MuteGroupIndex>-1</MuteGroupIndex>
+        <ModulationSetIndex>0</ModulationSetIndex>
+        <DeviceChainIndex>1</DeviceChainIndex>
+        <Mapping>
+          <Layer>Note-On Layer</Layer>
+          <BaseNote>48</BaseNote>
+          <NoteStart>0</NoteStart>
+          <NoteEnd>119</NoteEnd>
+          <MapKeyToPitch>true</MapKeyToPitch>
+          <VelocityStart>0</VelocityStart>
+          <VelocityEnd>127</VelocityEnd>
+          <MapVelocityToVolume>true</MapVelocityToVolume>
+        </Mapping>
+        <DisplayStart>0</DisplayStart>
+        <DisplayLength>689</DisplayLength>
+        <SelectionRangeStart>-1</SelectionRangeStart>
+        <SelectionRangeEnd>-1</SelectionRangeEnd>
+        <SelectedChannel>L+R</SelectedChannel>
+        <VZoomFactor>1.0</VZoomFactor>
+      </Sample>
+      <Sample>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>User Library</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Name>SQUARE</Name>
+        <FileName>//Temp:/var/folders/n6/91ctyclx4q7bh9rby0gl2pfw0000gn/T/Renoise-0-69169/Renoise_TmpPath-0-5/TempSampleRef271.flac</FileName>
+        <FileModificationDate>2025-02-03</FileModificationDate>
+        <FileModificationDayTime>09:54:26</FileModificationDayTime>
+        <Volume>1.0</Volume>
+        <Panning>0.5</Panning>
+        <Transpose>0</Transpose>
+        <Finetune>0</Finetune>
+        <BeatSyncIsActive>false</BeatSyncIsActive>
+        <BeatSyncMode>Repitch</BeatSyncMode>
+        <BeatSyncLines>16</BeatSyncLines>
+        <OneShotTrigger>false</OneShotTrigger>
+        <NewNoteAction>NoteOff</NewNoteAction>
+        <Oversample>false</Oversample>
+        <InterpolationMode>Cubic</InterpolationMode>
+        <AutoSeek>false</AutoSeek>
+        <AutoFade>false</AutoFade>
+        <LoopMode>Forward</LoopMode>
+        <LoopRelease>false</LoopRelease>
+        <LoopStart>0</LoopStart>
+        <LoopEnd>689</LoopEnd>
+        <SingleSliceTriggerEnabled>true</SingleSliceTriggerEnabled>
+        <IsAlias>false</IsAlias>
+        <MuteGroupIndex>-1</MuteGroupIndex>
+        <ModulationSetIndex>0</ModulationSetIndex>
+        <DeviceChainIndex>2</DeviceChainIndex>
+        <Mapping>
+          <Layer>Note-On Layer</Layer>
+          <BaseNote>48</BaseNote>
+          <NoteStart>0</NoteStart>
+          <NoteEnd>119</NoteEnd>
+          <MapKeyToPitch>true</MapKeyToPitch>
+          <VelocityStart>0</VelocityStart>
+          <VelocityEnd>127</VelocityEnd>
+          <MapVelocityToVolume>true</MapVelocityToVolume>
+        </Mapping>
+        <DisplayStart>0</DisplayStart>
+        <DisplayLength>689</DisplayLength>
+        <SelectionRangeStart>-1</SelectionRangeStart>
+        <SelectionRangeEnd>-1</SelectionRangeEnd>
+        <SelectedChannel>L+R</SelectedChannel>
+        <VZoomFactor>1.0</VZoomFactor>
+      </Sample>
+      <Sample>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>User Library</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Name>SAW</Name>
+        <FileName>//Temp:/var/folders/n6/91ctyclx4q7bh9rby0gl2pfw0000gn/T/Renoise-0-69169/Renoise_TmpPath-0-5/TempSampleRef272.flac</FileName>
+        <FileModificationDate>2025-02-03</FileModificationDate>
+        <FileModificationDayTime>09:54:26</FileModificationDayTime>
+        <Volume>1.0</Volume>
+        <Panning>0.5</Panning>
+        <Transpose>0</Transpose>
+        <Finetune>0</Finetune>
+        <BeatSyncIsActive>false</BeatSyncIsActive>
+        <BeatSyncMode>Repitch</BeatSyncMode>
+        <BeatSyncLines>16</BeatSyncLines>
+        <OneShotTrigger>false</OneShotTrigger>
+        <NewNoteAction>NoteOff</NewNoteAction>
+        <Oversample>false</Oversample>
+        <InterpolationMode>Cubic</InterpolationMode>
+        <AutoSeek>false</AutoSeek>
+        <AutoFade>false</AutoFade>
+        <LoopMode>Forward</LoopMode>
+        <LoopRelease>false</LoopRelease>
+        <LoopStart>0</LoopStart>
+        <LoopEnd>689</LoopEnd>
+        <SingleSliceTriggerEnabled>true</SingleSliceTriggerEnabled>
+        <IsAlias>false</IsAlias>
+        <MuteGroupIndex>-1</MuteGroupIndex>
+        <ModulationSetIndex>0</ModulationSetIndex>
+        <DeviceChainIndex>3</DeviceChainIndex>
+        <Mapping>
+          <Layer>Note-On Layer</Layer>
+          <BaseNote>48</BaseNote>
+          <NoteStart>0</NoteStart>
+          <NoteEnd>119</NoteEnd>
+          <MapKeyToPitch>true</MapKeyToPitch>
+          <VelocityStart>0</VelocityStart>
+          <VelocityEnd>127</VelocityEnd>
+          <MapVelocityToVolume>true</MapVelocityToVolume>
+        </Mapping>
+        <DisplayStart>0</DisplayStart>
+        <DisplayLength>689</DisplayLength>
+        <SelectionRangeStart>-1</SelectionRangeStart>
+        <SelectionRangeEnd>-1</SelectionRangeEnd>
+        <SelectedChannel>L+R</SelectedChannel>
+        <VZoomFactor>1.0</VZoomFactor>
+      </Sample>
+    </Samples>
+    <SelectedSampleIndex>3</SelectedSampleIndex>
+    <ModulationSets>
+      <ModulationSet>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Devices>
+          <SampleMixerModulationDevice type="SampleMixerModulationDevice">
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <Panning>
+              <Value>0.0</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Pitch>
+              <Value>-0.0666666627</Value>
+              <Visualization>Device only</Visualization>
+            </Pitch>
+            <PitchModulationRange>96</PitchModulationRange>
+            <Cutoff>
+              <Value>63.5</Value>
+              <Visualization>Device only</Visualization>
+            </Cutoff>
+            <Resonance>
+              <Value>63.5</Value>
+              <Visualization>Device only</Visualization>
+            </Resonance>
+            <Drive>
+              <Value>0.0</Value>
+              <Visualization>Device only</Visualization>
+            </Drive>
+          </SampleMixerModulationDevice>
+        </Devices>
+        <Name>Set 1</Name>
+        <FilterType>8</FilterType>
+        <FilterBankVersion>3</FilterBankVersion>
+      </ModulationSet>
+    </ModulationSets>
+    <SelectedModulationSetIndex>0</SelectedModulationSetIndex>
+    <DeviceChains>
+      <DeviceChain>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Devices>
+          <SampleMixerDevice type="SampleMixerDevice">
+            <CustomDeviceName>Mixer</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>false</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Panning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <PostPanning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </PostPanning>
+            <PostVolume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </PostVolume>
+          </SampleMixerDevice>
+          <DooferDevice type="DooferDevice">
+            <CustomDeviceName>FRAME 1</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>true</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Macro0>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>position</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>0</DestDeviceIndex>
+                  <DestParameterIndex>8</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro0>
+            <Macro1>
+              <Value>25</Value>
+              <Visualization>Device only</Visualization>
+              <Name>gain</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>2</DestDeviceIndex>
+                  <DestParameterIndex>1</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro1>
+            <Macro2>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 3</Name>
+            </Macro2>
+            <Macro3>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 4</Name>
+            </Macro3>
+            <Macro4>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 5</Name>
+            </Macro4>
+            <Macro5>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 6</Name>
+            </Macro5>
+            <Macro6>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 7</Name>
+            </Macro6>
+            <Macro7>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 8</Name>
+            </Macro7>
+            <NumActiveMacros>2</NumActiveMacros>
+            <ShowDevices>false</ShowDevices>
+            <DeviceChain>
+              <SelectedPresetName>Init</SelectedPresetName>
+              <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+              <SelectedPresetIsModified>true</SelectedPresetIsModified>
+              <Devices>
+                <LfoDevice type="LfoDevice">
+                  <CustomDeviceName>Gain CTL</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <DestTrack>
+                    <Value>-1</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestTrack>
+                  <DestEffect>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestEffect>
+                  <DestParameter>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestParameter>
+                  <Amplitude>
+                    <Value>0.25</Value>
+                    <Visualization>Device only</Visualization>
+                  </Amplitude>
+                  <Offset>
+                    <Value>-0.375</Value>
+                    <Visualization>Device only</Visualization>
+                  </Offset>
+                  <Frequency>
+                    <Value>9.99999997e-07</Value>
+                    <Visualization>Device only</Visualization>
+                  </Frequency>
+                  <Type>
+                    <Value>4</Value>
+                    <Visualization>Device only</Visualization>
+                  </Type>
+                  <CustomEnvelope>
+                    <PlayMode>Lines</PlayMode>
+                    <Length>61</Length>
+                    <ValueQuantum>0.0</ValueQuantum>
+                    <Polarity>Unipolar</Polarity>
+                    <Points>
+                      <Point>0,1.0,0.100000024</Point>
+                      <Point>20,0.0,0.0</Point>
+                    </Points>
+                  </CustomEnvelope>
+                  <CustomEnvelopeOneShot>false</CustomEnvelopeOneShot>
+                  <UseAdjustedEnvelopeLength>true</UseAdjustedEnvelopeLength>
+                </LfoDevice>
+                <GainerDevice type="GainerDevice">
+                  <CustomDeviceName>Gain</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Volume>
+                    <Value>0.0</Value>
+                    <Visualization>Mixer and Device</Visualization>
+                  </Volume>
+                  <Panning>
+                    <Value>0.5</Value>
+                    <Visualization>Device only</Visualization>
+                  </Panning>
+                  <LPhaseInvert>false</LPhaseInvert>
+                  <RPhaseInvert>false</RPhaseInvert>
+                  <SmoothParameterChanges>true</SmoothParameterChanges>
+                </GainerDevice>
+                <GainerDevice type="GainerDevice">
+                  <CustomDeviceName>makeup</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>true</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Volume>
+                    <Value>1.0</Value>
+                    <Visualization>Mixer and Device</Visualization>
+                  </Volume>
+                  <Panning>
+                    <Value>0.5</Value>
+                    <Visualization>Device only</Visualization>
+                  </Panning>
+                  <LPhaseInvert>false</LPhaseInvert>
+                  <RPhaseInvert>false</RPhaseInvert>
+                  <SmoothParameterChanges>true</SmoothParameterChanges>
+                </GainerDevice>
+              </Devices>
+            </DeviceChain>
+          </DooferDevice>
+          <SendDevice type="SendDevice">
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <SendAmount>
+              <Value>1.0</Value>
+              <Visualization>Mixer and Device</Visualization>
+            </SendAmount>
+            <SendPan>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </SendPan>
+            <DestSendTrack>
+              <Value>4</Value>
+              <Visualization>Device only</Visualization>
+            </DestSendTrack>
+            <MuteSource>true</MuteSource>
+            <SmoothParameterChanges>true</SmoothParameterChanges>
+            <ApplyPostVolume>true</ApplyPostVolume>
+          </SendDevice>
+        </Devices>
+        <Name>SINE</Name>
+        <RoutingIndex>-1</RoutingIndex>
+      </DeviceChain>
+      <DeviceChain>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Devices>
+          <SampleMixerDevice type="SampleMixerDevice">
+            <CustomDeviceName>Mixer</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>false</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Panning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <PostPanning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </PostPanning>
+            <PostVolume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </PostVolume>
+          </SampleMixerDevice>
+          <DooferDevice type="DooferDevice">
+            <CustomDeviceName>FRAME 2</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>true</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Macro0>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>position</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>0</DestDeviceIndex>
+                  <DestParameterIndex>8</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro0>
+            <Macro1>
+              <Value>25</Value>
+              <Visualization>Device only</Visualization>
+              <Name>gain</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>2</DestDeviceIndex>
+                  <DestParameterIndex>1</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro1>
+            <Macro2>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 3</Name>
+            </Macro2>
+            <Macro3>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 4</Name>
+            </Macro3>
+            <Macro4>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 5</Name>
+            </Macro4>
+            <Macro5>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 6</Name>
+            </Macro5>
+            <Macro6>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 7</Name>
+            </Macro6>
+            <Macro7>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 8</Name>
+            </Macro7>
+            <NumActiveMacros>2</NumActiveMacros>
+            <ShowDevices>false</ShowDevices>
+            <DeviceChain>
+              <SelectedPresetName>Init</SelectedPresetName>
+              <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+              <SelectedPresetIsModified>true</SelectedPresetIsModified>
+              <Devices>
+                <LfoDevice type="LfoDevice">
+                  <CustomDeviceName>Gain CTL</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <DestTrack>
+                    <Value>-1</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestTrack>
+                  <DestEffect>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestEffect>
+                  <DestParameter>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestParameter>
+                  <Amplitude>
+                    <Value>0.25</Value>
+                    <Visualization>Device only</Visualization>
+                  </Amplitude>
+                  <Offset>
+                    <Value>-0.375</Value>
+                    <Visualization>Device only</Visualization>
+                  </Offset>
+                  <Frequency>
+                    <Value>9.99999997e-07</Value>
+                    <Visualization>Device only</Visualization>
+                  </Frequency>
+                  <Type>
+                    <Value>4</Value>
+                    <Visualization>Device only</Visualization>
+                  </Type>
+                  <CustomEnvelope>
+                    <PlayMode>Lines</PlayMode>
+                    <Length>61</Length>
+                    <ValueQuantum>0.0</ValueQuantum>
+                    <Polarity>Unipolar</Polarity>
+                    <Points>
+                      <Point>0,0.0,-0.100000024</Point>
+                      <Point>20,1.0,0.100000024</Point>
+                      <Point>40,0.0,0.0</Point>
+                    </Points>
+                  </CustomEnvelope>
+                  <CustomEnvelopeOneShot>false</CustomEnvelopeOneShot>
+                  <UseAdjustedEnvelopeLength>true</UseAdjustedEnvelopeLength>
+                </LfoDevice>
+                <GainerDevice type="GainerDevice">
+                  <CustomDeviceName>Gain</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Volume>
+                    <Value>0.692136526</Value>
+                    <Visualization>Mixer and Device</Visualization>
+                  </Volume>
+                  <Panning>
+                    <Value>0.5</Value>
+                    <Visualization>Device only</Visualization>
+                  </Panning>
+                  <LPhaseInvert>false</LPhaseInvert>
+                  <RPhaseInvert>false</RPhaseInvert>
+                  <SmoothParameterChanges>true</SmoothParameterChanges>
+                </GainerDevice>
+                <GainerDevice type="GainerDevice">
+                  <CustomDeviceName>makeup</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>true</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Volume>
+                    <Value>1.0</Value>
+                    <Visualization>Mixer and Device</Visualization>
+                  </Volume>
+                  <Panning>
+                    <Value>0.5</Value>
+                    <Visualization>Device only</Visualization>
+                  </Panning>
+                  <LPhaseInvert>false</LPhaseInvert>
+                  <RPhaseInvert>false</RPhaseInvert>
+                  <SmoothParameterChanges>true</SmoothParameterChanges>
+                </GainerDevice>
+              </Devices>
+            </DeviceChain>
+          </DooferDevice>
+          <SendDevice type="SendDevice">
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <SendAmount>
+              <Value>1.0</Value>
+              <Visualization>Mixer and Device</Visualization>
+            </SendAmount>
+            <SendPan>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </SendPan>
+            <DestSendTrack>
+              <Value>4</Value>
+              <Visualization>Device only</Visualization>
+            </DestSendTrack>
+            <MuteSource>true</MuteSource>
+            <SmoothParameterChanges>true</SmoothParameterChanges>
+            <ApplyPostVolume>true</ApplyPostVolume>
+          </SendDevice>
+        </Devices>
+        <Name>TRI</Name>
+        <RoutingIndex>-1</RoutingIndex>
+      </DeviceChain>
+      <DeviceChain>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Devices>
+          <SampleMixerDevice type="SampleMixerDevice">
+            <CustomDeviceName>Mixer</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>false</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Panning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <PostPanning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </PostPanning>
+            <PostVolume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </PostVolume>
+          </SampleMixerDevice>
+          <DooferDevice type="DooferDevice">
+            <CustomDeviceName>FRAME 3</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>true</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Macro0>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>position</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>0</DestDeviceIndex>
+                  <DestParameterIndex>8</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro0>
+            <Macro1>
+              <Value>25</Value>
+              <Visualization>Device only</Visualization>
+              <Name>gain</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>2</DestDeviceIndex>
+                  <DestParameterIndex>1</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro1>
+            <Macro2>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 3</Name>
+            </Macro2>
+            <Macro3>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 4</Name>
+            </Macro3>
+            <Macro4>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 5</Name>
+            </Macro4>
+            <Macro5>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 6</Name>
+            </Macro5>
+            <Macro6>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 7</Name>
+            </Macro6>
+            <Macro7>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 8</Name>
+            </Macro7>
+            <NumActiveMacros>2</NumActiveMacros>
+            <ShowDevices>false</ShowDevices>
+            <DeviceChain>
+              <SelectedPresetName>Init</SelectedPresetName>
+              <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+              <SelectedPresetIsModified>true</SelectedPresetIsModified>
+              <Devices>
+                <LfoDevice type="LfoDevice">
+                  <CustomDeviceName>Gain CTL</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <DestTrack>
+                    <Value>-1</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestTrack>
+                  <DestEffect>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestEffect>
+                  <DestParameter>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestParameter>
+                  <Amplitude>
+                    <Value>0.25</Value>
+                    <Visualization>Device only</Visualization>
+                  </Amplitude>
+                  <Offset>
+                    <Value>-0.375</Value>
+                    <Visualization>Device only</Visualization>
+                  </Offset>
+                  <Frequency>
+                    <Value>9.99999997e-07</Value>
+                    <Visualization>Device only</Visualization>
+                  </Frequency>
+                  <Type>
+                    <Value>4</Value>
+                    <Visualization>Device only</Visualization>
+                  </Type>
+                  <CustomEnvelope>
+                    <PlayMode>Lines</PlayMode>
+                    <Length>61</Length>
+                    <ValueQuantum>0.0</ValueQuantum>
+                    <Polarity>Unipolar</Polarity>
+                    <Points>
+                      <Point>20,0.0,-0.100000024</Point>
+                      <Point>40,1.0,0.100000024</Point>
+                      <Point>60,0.0,0.0</Point>
+                    </Points>
+                  </CustomEnvelope>
+                  <CustomEnvelopeOneShot>false</CustomEnvelopeOneShot>
+                  <UseAdjustedEnvelopeLength>true</UseAdjustedEnvelopeLength>
+                </LfoDevice>
+                <GainerDevice type="GainerDevice">
+                  <CustomDeviceName>Gain</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Volume>
+                    <Value>0.692209482</Value>
+                    <Visualization>Mixer and Device</Visualization>
+                  </Volume>
+                  <Panning>
+                    <Value>0.5</Value>
+                    <Visualization>Device only</Visualization>
+                  </Panning>
+                  <LPhaseInvert>false</LPhaseInvert>
+                  <RPhaseInvert>false</RPhaseInvert>
+                  <SmoothParameterChanges>true</SmoothParameterChanges>
+                </GainerDevice>
+                <GainerDevice type="GainerDevice">
+                  <CustomDeviceName>makeup</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>true</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Volume>
+                    <Value>1.0</Value>
+                    <Visualization>Mixer and Device</Visualization>
+                  </Volume>
+                  <Panning>
+                    <Value>0.5</Value>
+                    <Visualization>Device only</Visualization>
+                  </Panning>
+                  <LPhaseInvert>false</LPhaseInvert>
+                  <RPhaseInvert>false</RPhaseInvert>
+                  <SmoothParameterChanges>true</SmoothParameterChanges>
+                </GainerDevice>
+              </Devices>
+            </DeviceChain>
+          </DooferDevice>
+          <SendDevice type="SendDevice">
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <SendAmount>
+              <Value>1.0</Value>
+              <Visualization>Mixer and Device</Visualization>
+            </SendAmount>
+            <SendPan>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </SendPan>
+            <DestSendTrack>
+              <Value>4</Value>
+              <Visualization>Device only</Visualization>
+            </DestSendTrack>
+            <MuteSource>true</MuteSource>
+            <SmoothParameterChanges>true</SmoothParameterChanges>
+            <ApplyPostVolume>true</ApplyPostVolume>
+          </SendDevice>
+        </Devices>
+        <Name>SQUARE</Name>
+        <RoutingIndex>-1</RoutingIndex>
+      </DeviceChain>
+      <DeviceChain>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Devices>
+          <SampleMixerDevice type="SampleMixerDevice">
+            <CustomDeviceName>Mixer</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>false</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Panning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <PostPanning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </PostPanning>
+            <PostVolume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </PostVolume>
+          </SampleMixerDevice>
+          <DooferDevice type="DooferDevice">
+            <CustomDeviceName>FRAME 4</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>true</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Macro0>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>position</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>0</DestDeviceIndex>
+                  <DestParameterIndex>8</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro0>
+            <Macro1>
+              <Value>25</Value>
+              <Visualization>Device only</Visualization>
+              <Name>gain</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>2</DestDeviceIndex>
+                  <DestParameterIndex>1</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro1>
+            <Macro2>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 3</Name>
+            </Macro2>
+            <Macro3>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 4</Name>
+            </Macro3>
+            <Macro4>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 5</Name>
+            </Macro4>
+            <Macro5>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 6</Name>
+            </Macro5>
+            <Macro6>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 7</Name>
+            </Macro6>
+            <Macro7>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 8</Name>
+            </Macro7>
+            <NumActiveMacros>2</NumActiveMacros>
+            <ShowDevices>false</ShowDevices>
+            <DeviceChain>
+              <SelectedPresetName>Init</SelectedPresetName>
+              <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+              <SelectedPresetIsModified>true</SelectedPresetIsModified>
+              <Devices>
+                <LfoDevice type="LfoDevice">
+                  <CustomDeviceName>Gain CTL</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <DestTrack>
+                    <Value>-1</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestTrack>
+                  <DestEffect>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestEffect>
+                  <DestParameter>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestParameter>
+                  <Amplitude>
+                    <Value>0.25</Value>
+                    <Visualization>Device only</Visualization>
+                  </Amplitude>
+                  <Offset>
+                    <Value>-0.375</Value>
+                    <Visualization>Device only</Visualization>
+                  </Offset>
+                  <Frequency>
+                    <Value>9.99999997e-07</Value>
+                    <Visualization>Device only</Visualization>
+                  </Frequency>
+                  <Type>
+                    <Value>4</Value>
+                    <Visualization>Device only</Visualization>
+                  </Type>
+                  <CustomEnvelope>
+                    <PlayMode>Lines</PlayMode>
+                    <Length>61</Length>
+                    <ValueQuantum>0.0</ValueQuantum>
+                    <Polarity>Unipolar</Polarity>
+                    <Points>
+                      <Point>0,0.0,0.0</Point>
+                      <Point>40,0.0,-0.100000024</Point>
+                      <Point>60,1.0,0.0</Point>
+                    </Points>
+                  </CustomEnvelope>
+                  <CustomEnvelopeOneShot>false</CustomEnvelopeOneShot>
+                  <UseAdjustedEnvelopeLength>true</UseAdjustedEnvelopeLength>
+                </LfoDevice>
+                <GainerDevice type="GainerDevice">
+                  <CustomDeviceName>Gain</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Volume>
+                    <Value>0.0</Value>
+                    <Visualization>Mixer and Device</Visualization>
+                  </Volume>
+                  <Panning>
+                    <Value>0.5</Value>
+                    <Visualization>Device only</Visualization>
+                  </Panning>
+                  <LPhaseInvert>false</LPhaseInvert>
+                  <RPhaseInvert>false</RPhaseInvert>
+                  <SmoothParameterChanges>true</SmoothParameterChanges>
+                </GainerDevice>
+                <GainerDevice type="GainerDevice">
+                  <CustomDeviceName>makeup</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>true</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Volume>
+                    <Value>1.0</Value>
+                    <Visualization>Mixer and Device</Visualization>
+                  </Volume>
+                  <Panning>
+                    <Value>0.5</Value>
+                    <Visualization>Device only</Visualization>
+                  </Panning>
+                  <LPhaseInvert>false</LPhaseInvert>
+                  <RPhaseInvert>false</RPhaseInvert>
+                  <SmoothParameterChanges>true</SmoothParameterChanges>
+                </GainerDevice>
+              </Devices>
+            </DeviceChain>
+          </DooferDevice>
+          <SendDevice type="SendDevice">
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <SendAmount>
+              <Value>1.0</Value>
+              <Visualization>Mixer and Device</Visualization>
+            </SendAmount>
+            <SendPan>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </SendPan>
+            <DestSendTrack>
+              <Value>4</Value>
+              <Visualization>Device only</Visualization>
+            </DestSendTrack>
+            <MuteSource>true</MuteSource>
+            <SmoothParameterChanges>true</SmoothParameterChanges>
+            <ApplyPostVolume>true</ApplyPostVolume>
+          </SendDevice>
+        </Devices>
+        <Name>SAW</Name>
+        <RoutingIndex>-1</RoutingIndex>
+      </DeviceChain>
+      <DeviceChain>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Devices>
+          <SampleMixerDevice type="SampleMixerDevice">
+            <CustomDeviceName>Mixer</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>false</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Panning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <PostPanning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </PostPanning>
+            <PostVolume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </PostVolume>
+          </SampleMixerDevice>
+        </Devices>
+        <Name>SUM</Name>
+        <RoutingIndex>-1</RoutingIndex>
+      </DeviceChain>
+      <DeviceChain>
+        <SelectedPresetName>Init</SelectedPresetName>
+        <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+        <Devices>
+          <SampleMixerDevice type="SampleMixerDevice">
+            <CustomDeviceName>Mixer</CustomDeviceName>
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>false</IsSelected>
+            <SelectedPresetName>Init</SelectedPresetName>
+            <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+            <SelectedPresetIsModified>false</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Panning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </Panning>
+            <Volume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </Volume>
+            <PostPanning>
+              <Value>0.5</Value>
+              <Visualization>Device only</Visualization>
+            </PostPanning>
+            <PostVolume>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </PostVolume>
+          </SampleMixerDevice>
+          <DooferDevice type="DooferDevice">
+            <IsMaximized>true</IsMaximized>
+            <IsSelected>true</IsSelected>
+            <SelectedPresetName>UTIL - THRU•Z∑RO•FM•••</SelectedPresetName>
+            <SelectedPresetLibrary>User Library</SelectedPresetLibrary>
+            <SelectedPresetIsModified>true</SelectedPresetIsModified>
+            <IsActive>
+              <Value>1.0</Value>
+              <Visualization>Device only</Visualization>
+            </IsActive>
+            <Macro0>
+              <Value>6.66666698</Value>
+              <Visualization>Device only</Visualization>
+              <Name>AMP</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>0</DestDeviceIndex>
+                  <DestParameterIndex>4</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro0>
+            <Macro1>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>OFFSET</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>0</DestDeviceIndex>
+                  <DestParameterIndex>5</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro1>
+            <Macro2>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>FREQ</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>0</DestDeviceIndex>
+                  <DestParameterIndex>6</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro2>
+            <Macro3>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>SHAPE</Name>
+              <Mappings>
+                <Mapping>
+                  <DestDeviceIndex>0</DestDeviceIndex>
+                  <DestParameterIndex>7</DestParameterIndex>
+                  <Min>0.0</Min>
+                  <Max>1.0</Max>
+                  <Scaling>Linear</Scaling>
+                </Mapping>
+              </Mappings>
+            </Macro3>
+            <Macro4>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 5</Name>
+            </Macro4>
+            <Macro5>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 6</Name>
+            </Macro5>
+            <Macro6>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 7</Name>
+            </Macro6>
+            <Macro7>
+              <Value>50</Value>
+              <Visualization>Device only</Visualization>
+              <Name>Macro 8</Name>
+            </Macro7>
+            <NumActiveMacros>4</NumActiveMacros>
+            <ShowDevices>true</ShowDevices>
+            <DeviceChain>
+              <SelectedPresetName>Init</SelectedPresetName>
+              <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+              <SelectedPresetIsModified>true</SelectedPresetIsModified>
+              <Devices>
+                <LfoDevice type="LfoDevice">
+                  <CustomDeviceName>FM SHAPE</CustomDeviceName>
+                  <IsMaximized>true</IsMaximized>
+                  <IsSelected>true</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <DestTrack>
+                    <Value>-1</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestTrack>
+                  <DestEffect>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestEffect>
+                  <DestParameter>
+                    <Value>2</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestParameter>
+                  <Amplitude>
+                    <Value>0.0666666701</Value>
+                    <Visualization>Device only</Visualization>
+                  </Amplitude>
+                  <Offset>
+                    <Value>0.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </Offset>
+                  <Frequency>
+                    <Value>30.0000019</Value>
+                    <Visualization>Device only</Visualization>
+                  </Frequency>
+                  <Type>
+                    <Value>2</Value>
+                    <Visualization>Device only</Visualization>
+                  </Type>
+                  <CustomEnvelope>
+                    <PlayMode>Lines</PlayMode>
+                    <Length>64</Length>
+                    <ValueQuantum>0.0</ValueQuantum>
+                    <Polarity>Unipolar</Polarity>
+                    <Points>
+                      <Point>0,1.0,0.162109375</Point>
+                      <Point>63,0.0,0.0</Point>
+                    </Points>
+                  </CustomEnvelope>
+                  <CustomEnvelopeOneShot>false</CustomEnvelopeOneShot>
+                  <UseAdjustedEnvelopeLength>true</UseAdjustedEnvelopeLength>
+                </LfoDevice>
+                <DooferDevice type="DooferDevice">
+                  <IsMaximized>false</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>UTIL - MACRO BRIDGE</SelectedPresetName>
+                  <SelectedPresetLibrary>User Library</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <Macro0>
+                    <Value>50</Value>
+                    <Visualization>Device only</Visualization>
+                    <Name>Macro 1</Name>
+                    <Mappings>
+                      <Mapping>
+                        <DestDeviceIndex>0</DestDeviceIndex>
+                        <DestParameterIndex>1</DestParameterIndex>
+                        <Min>0.0</Min>
+                        <Max>1.0</Max>
+                        <Scaling>Linear</Scaling>
+                      </Mapping>
+                    </Mappings>
+                  </Macro0>
+                  <Macro1>
+                    <Value>46.6666679</Value>
+                    <Visualization>Device only</Visualization>
+                    <Name>Macro 2</Name>
+                    <Mappings>
+                      <Mapping>
+                        <DestDeviceIndex>0</DestDeviceIndex>
+                        <DestParameterIndex>2</DestParameterIndex>
+                        <Min>0.0</Min>
+                        <Max>1.0</Max>
+                        <Scaling>Linear</Scaling>
+                      </Mapping>
+                    </Mappings>
+                  </Macro1>
+                  <Macro2>
+                    <Value>50</Value>
+                    <Visualization>Device only</Visualization>
+                    <Name>Macro 3</Name>
+                    <Mappings>
+                      <Mapping>
+                        <DestDeviceIndex>0</DestDeviceIndex>
+                        <DestParameterIndex>3</DestParameterIndex>
+                        <Min>0.0</Min>
+                        <Max>1.0</Max>
+                        <Scaling>Linear</Scaling>
+                      </Mapping>
+                    </Mappings>
+                  </Macro2>
+                  <Macro3>
+                    <Value>50</Value>
+                    <Visualization>Device only</Visualization>
+                    <Name>Macro 4</Name>
+                    <Mappings>
+                      <Mapping>
+                        <DestDeviceIndex>0</DestDeviceIndex>
+                        <DestParameterIndex>4</DestParameterIndex>
+                        <Min>0.0</Min>
+                        <Max>1.0</Max>
+                        <Scaling>Linear</Scaling>
+                      </Mapping>
+                    </Mappings>
+                  </Macro3>
+                  <Macro4>
+                    <Value>50</Value>
+                    <Visualization>Device only</Visualization>
+                    <Name>Macro 5</Name>
+                    <Mappings>
+                      <Mapping>
+                        <DestDeviceIndex>0</DestDeviceIndex>
+                        <DestParameterIndex>5</DestParameterIndex>
+                        <Min>0.0</Min>
+                        <Max>1.0</Max>
+                        <Scaling>Linear</Scaling>
+                      </Mapping>
+                    </Mappings>
+                  </Macro4>
+                  <Macro5>
+                    <Value>50</Value>
+                    <Visualization>Device only</Visualization>
+                    <Name>Macro 6</Name>
+                    <Mappings>
+                      <Mapping>
+                        <DestDeviceIndex>0</DestDeviceIndex>
+                        <DestParameterIndex>6</DestParameterIndex>
+                        <Min>0.0</Min>
+                        <Max>1.0</Max>
+                        <Scaling>Linear</Scaling>
+                      </Mapping>
+                    </Mappings>
+                  </Macro5>
+                  <Macro6>
+                    <Value>50</Value>
+                    <Visualization>Device only</Visualization>
+                    <Name>Macro 7</Name>
+                    <Mappings>
+                      <Mapping>
+                        <DestDeviceIndex>0</DestDeviceIndex>
+                        <DestParameterIndex>7</DestParameterIndex>
+                        <Min>0.0</Min>
+                        <Max>1.0</Max>
+                        <Scaling>Linear</Scaling>
+                      </Mapping>
+                    </Mappings>
+                  </Macro6>
+                  <Macro7>
+                    <Value>50</Value>
+                    <Visualization>Device only</Visualization>
+                    <Name>Macro 8</Name>
+                    <Mappings>
+                      <Mapping>
+                        <DestDeviceIndex>0</DestDeviceIndex>
+                        <DestParameterIndex>8</DestParameterIndex>
+                        <Min>0.0</Min>
+                        <Max>1.0</Max>
+                        <Scaling>Linear</Scaling>
+                      </Mapping>
+                    </Mappings>
+                  </Macro7>
+                  <NumActiveMacros>8</NumActiveMacros>
+                  <ShowDevices>false</ShowDevices>
+                  <DeviceChain>
+                    <SelectedPresetName>Init</SelectedPresetName>
+                    <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                    <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                    <Devices>
+                      <InstrumentMacroDevice type="InstrumentMacroDevice">
+                        <IsMaximized>true</IsMaximized>
+                        <IsSelected>true</IsSelected>
+                        <SelectedPresetName>Init</SelectedPresetName>
+                        <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                        <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                        <IsActive>
+                          <Value>1.0</Value>
+                          <Visualization>Device only</Visualization>
+                        </IsActive>
+                        <ParameterValue0>
+                          <Value>0.5</Value>
+                          <Visualization>Device only</Visualization>
+                        </ParameterValue0>
+                        <ParameterValue1>
+                          <Value>0.466666669</Value>
+                          <Visualization>Device only</Visualization>
+                        </ParameterValue1>
+                        <ParameterValue2>
+                          <Value>0.5</Value>
+                          <Visualization>Device only</Visualization>
+                        </ParameterValue2>
+                        <ParameterValue3>
+                          <Value>0.5</Value>
+                          <Visualization>Device only</Visualization>
+                        </ParameterValue3>
+                        <ParameterValue4>
+                          <Value>0.5</Value>
+                          <Visualization>Device only</Visualization>
+                        </ParameterValue4>
+                        <ParameterValue5>
+                          <Value>0.5</Value>
+                          <Visualization>Device only</Visualization>
+                        </ParameterValue5>
+                        <ParameterValue6>
+                          <Value>0.5</Value>
+                          <Visualization>Device only</Visualization>
+                        </ParameterValue6>
+                        <ParameterValue7>
+                          <Value>0.5</Value>
+                          <Visualization>Device only</Visualization>
+                        </ParameterValue7>
+                        <PitchbendValue>
+                          <Value>0.5</Value>
+                          <Visualization>Device only</Visualization>
+                        </PitchbendValue>
+                        <ModulationValue>
+                          <Value>0.0</Value>
+                          <Visualization>Device only</Visualization>
+                        </ModulationValue>
+                        <ChannelPressureValue>
+                          <Value>0.0</Value>
+                          <Visualization>Device only</Visualization>
+                        </ChannelPressureValue>
+                        <PhraseProgrammValue>
+                          <Value>0.0</Value>
+                          <Visualization>Device only</Visualization>
+                        </PhraseProgrammValue>
+                        <LinkedInstrument>30</LinkedInstrument>
+                      </InstrumentMacroDevice>
+                    </Devices>
+                  </DeviceChain>
+                </DooferDevice>
+                <KeyTrackingDevice type="KeyTrackingDevice">
+                  <IsMaximized>false</IsMaximized>
+                  <IsSelected>false</IsSelected>
+                  <SelectedPresetName>Init</SelectedPresetName>
+                  <SelectedPresetLibrary>Bundled Content</SelectedPresetLibrary>
+                  <SelectedPresetIsModified>true</SelectedPresetIsModified>
+                  <IsActive>
+                    <Value>1.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </IsActive>
+                  <SrcInstrument>-1</SrcInstrument>
+                  <DestScaling>Linear</DestScaling>
+                  <KeyTrackingMode>Clamp</KeyTrackingMode>
+                  <KeyTrackingMin>36</KeyTrackingMin>
+                  <KeyTrackingMax>72</KeyTrackingMax>
+                  <DestTrack>
+                    <Value>-1</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestTrack>
+                  <DestEffect>
+                    <Value>0.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestEffect>
+                  <DestParameter>
+                    <Value>8</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestParameter>
+                  <DestMin>
+                    <Value>0.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestMin>
+                  <DestMax>
+                    <Value>0.0</Value>
+                    <Visualization>Device only</Visualization>
+                  </DestMax>
+                </KeyTrackingDevice>
+              </Devices>
+            </DeviceChain>
+          </DooferDevice>
+        </Devices>
+        <Name>FX Chain 06</Name>
+        <RoutingIndex>-1</RoutingIndex>
+      </DeviceChain>
+    </DeviceChains>
+    <SelectedDeviceChainIndex>3</SelectedDeviceChainIndex>
+    <KeyzoneOverlappingMode>Play All</KeyzoneOverlappingMode>
+    <SplitMap>
+      <SelectedPresetName>Init</SelectedPresetName>
+      <SelectedPresetIsModified>true</SelectedPresetIsModified>
+    </SplitMap>
+  </SampleGenerator>
+  <PluginGenerator>
+    <Channel>0</Channel>
+    <Transpose>0</Transpose>
+    <Volume>1.0</Volume>
+    <OutputRoutings>
+      <OutputRouting>
+        <Enabled>true</Enabled>
+        <Name>Bus #01</Name>
+        <MixMode>L+R</MixMode>
+        <AutoAssign>true</AutoAssign>
+        <AssignedTrack>-1</AssignedTrack>
+      </OutputRouting>
+    </OutputRoutings>
+    <MidiOutputRoutingIndex>-1</MidiOutputRoutingIndex>
+    <AutoSuspend>true</AutoSuspend>
+    <AliasInstrumentIndex>-1</AliasInstrumentIndex>
+    <AliasFxIndices>-1,-1</AliasFxIndices>
+  </PluginGenerator>
+  <MidiGenerator>
+    <Channel>0</Channel>
+    <InstrumentType>ext. MIDI</InstrumentType>
+    <Delay>0</Delay>
+    <Program>-1</Program>
+    <Bank>-1</Bank>
+    <BankOrder>MSB, LSB</BankOrder>
+    <Transpose>0</Transpose>
+    <Length>8000</Length>
+  </MidiGenerator>
+  <ActiveGeneratorTab>Samples</ActiveGeneratorTab>
+</RenoiseInstrument>
