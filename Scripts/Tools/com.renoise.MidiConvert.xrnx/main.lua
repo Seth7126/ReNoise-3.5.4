@@ -10,7 +10,7 @@ require "ProcessSlicer"
 require "Midi"
 -- require "import"
 require "export"
-
+require "FancyStatusMessage"
 
 --------------------------------------------------------------------------------
 -- Helper functions
